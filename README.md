@@ -5,6 +5,10 @@
 
 ---
 
+## Live Demo
+
+🌐 **[showup-ai.vercel.app](https://park-rest.vercel.app/)** ← try it here
+
 ## The Problem
 
 Urban parking is broken. Drivers waste fuel and time circling blocks looking for a spot, while private driveways and garages sit empty. Existing solutions rely on centralized platforms that take large cuts, delay payouts, and create friction for both sides. There is no trustless, low-fee, real-time alternative.
