@@ -7,7 +7,7 @@
 
 ## Live Demo
 
-🌐 **[showup-ai.vercel.app](https://park-rest.vercel.app/)** ← try it here
+🌐 **[park-rest.vercel.app/](https://park-rest.vercel.app/)** ← try it here
 
 ## The Problem
 
